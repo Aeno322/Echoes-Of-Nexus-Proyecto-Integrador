@@ -1,6 +1,8 @@
 # Echoes-Of-Nexus-Proyecto-Integrador
 Proyecto Integrador, Abdiel Montufar, David Davila, Carlos Sukasi 
 Video de Explicacion: https://www.youtube.com/watch?v=dADLtOHkC4w
+Video Explicativo fase IV:https://www.youtube.com/watch?v=PWaS5yZBIsc
+
 
 # Echoes of Nexus
 
